@@ -1,0 +1,62 @@
+@import "tailwindcss";
+/* @import url("/aricons/aricons.css"); */
+
+:root {
+  --ar-primary: #7049e8;
+  --ar-secondary: #3978f6;
+  --ar-primary-hover: #5f38d5;
+  --ar-background: #ffffff;
+  --ar-foreground: #17152b;
+  --ar-muted: #73738a;
+  --ar-border: #e9e7f0;
+  --ar-surface: #f8f7fc;
+  --ar-gradient: linear-gradient(135deg, var(--ar-primary), var(--ar-secondary));
+}
+
+@theme inline {
+  --color-ar-primary: var(--ar-primary);
+  --color-ar-secondary: var(--ar-secondary);
+  --color-ar-foreground: var(--ar-foreground);
+  --color-ar-muted: var(--ar-muted);
+  --color-ar-border: var(--ar-border);
+  --color-ar-surface: var(--ar-surface);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ar-background);
+  color: var(--ar-foreground);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+button {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.7;
+}
+
+::selection {
+  background: var(--ar-primary);
+  color: white;
+}

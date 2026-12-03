@@ -1,0 +1,16 @@
+{
+  "name": "aricons-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+"scripts": {
+  "build:fonts": "node packages/icons/scripts/build-font.mjs",
+  "build:css": "node packages/icons/scripts/build-css.mjs",
+  "build:catalog": "node packages/icons/scripts/build-catalog.mjs",
+  "build:icons": "npm run build:fonts && npm run build:css && npm run build:catalog"
+},
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "fantasticon": "^1.1.1"
+  }
+}

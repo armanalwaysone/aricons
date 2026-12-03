@@ -1,0 +1,29 @@
+
+{
+  "name": "aricons",
+  "version": "1.0.0",
+  "description": "Modern customizable icon font library for developers",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "style": "./dist/aricons.css",
+  "unpkg": "./dist/aricons.min.css",
+  "exports": {
+    "./aricons.css": "./dist/aricons.css",
+    "./aricons.min.css": "./dist/aricons.min.css",
+    "./metadata": "./dist/icons-meta.json",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "aricons",
+    "icons",
+    "icon-font",
+    "web-icons",
+    "woff2",
+    "font-icons"
+  ]
+}

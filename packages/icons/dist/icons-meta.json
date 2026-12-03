@@ -1,0 +1,24 @@
+{
+  "name": "aricons",
+  "version": "1.0.0",
+  "total": 1,
+  "icons": [
+    {
+      "name": "shop",
+      "category": "General",
+      "tags": [
+        "shop"
+      ],
+      "unicode": {
+        "regular": 61697,
+        "thin": 61697,
+        "bold": 61697
+      },
+      "styles": [
+        "regular",
+        "thin",
+        "bold"
+      ]
+    }
+  ]
+}
