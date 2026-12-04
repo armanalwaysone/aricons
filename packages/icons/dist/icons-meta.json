@@ -1,7 +1,7 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 3,
+  "total": 4,
   "icons": [
     {
       "name": "apple-music",
@@ -41,6 +41,21 @@
         "solid": 61699
       },
       "styles": [
+        "solid"
+      ]
+    },
+    {
+      "name": "zerro",
+      "category": "General",
+      "tags": [
+        "zerro"
+      ],
+      "unicode": {
+        "regular": 61698,
+        "solid": 61700
+      },
+      "styles": [
+        "regular",
         "solid"
       ]
     }

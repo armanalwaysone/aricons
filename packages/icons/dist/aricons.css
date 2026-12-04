@@ -16,6 +16,10 @@
   content: "\f101";
 }
 
+.ar.zerro::before {
+  content: "\f102";
+}
+
 @font-face {
   font-family: "aricons-solid";
   src: url("./aricons-solid.woff2") format("woff2");
@@ -40,5 +44,9 @@
 
 .ar-solid.shop::before {
   content: "\f103";
+}
+
+.ar-solid.zerro::before {
+  content: "\f104";
 }
 
