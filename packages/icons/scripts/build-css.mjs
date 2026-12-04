@@ -1,37 +1,30 @@
-import { readFile, writeFile } from "node:fs/promises";
-import { resolve } from "node:path";
-import CleanCSS from "clean-css";
 
-const root = process.cwd();
-const dist = resolve(root, "packages/icons/dist");
+import fs from "node:fs";
+import path from "node:path";
+
+const distDir = path.resolve(process.cwd(), "packages/icons/dist");
 
 const styles = [
   {
-    prefix: "ar",
+    name: "regular",
     font: "aricons",
-    meta: "aricons-meta.json"
+    prefix: "ar"
   },
   {
-    prefix: "ar-thin",
-    font: "aricons-thin",
-    meta: "aricons-thin-meta.json"
-  },
-  {
-    prefix: "ar-bold",
-    font: "aricons-bold",
-    meta: "aricons-bold-meta.json"
+    name: "solid",
+    font: "aricons-solid",
+    prefix: "ar-solid"
   }
 ];
 
-const rules = [];
+let css = "";
 
 for (const style of styles) {
   const metadata = JSON.parse(
-    await readFile(resolve(dist, style.meta), "utf8")
+    fs.readFileSync(path.join(distDir, `${style.font}-meta.json`), "utf8")
   );
 
-  rules.push(`
-@font-face {
+  css += `@font-face {
   font-family: "${style.font}";
   src: url("./${style.font}.woff2") format("woff2");
   font-weight: normal;
@@ -43,53 +36,23 @@ for (const style of styles) {
   font-family: "${style.font}";
   font-style: normal;
   font-weight: normal;
-  line-height: 1;
-  display: inline-block;
-  vertical-align: middle;
-  speak: none;
 }
 
-.${style.prefix}::before {
-  display: inline-block;
-}
-`);
+`;
 
-  for (const [name, codepoint] of Object.entries(metadata)) {
-    const hex = Number(codepoint).toString(16);
-
-    rules.push(`
-.${style.prefix}.${name}::before {
-  content: "\\${hex}";
+  for (const [name, unicode] of Object.entries(metadata)) {
+    css += `.${style.prefix}.${name}::before {
+  content: "\\${Number(unicode).toString(16)}";
 }
-`);
+
+`;
   }
 }
 
-const base = `
-.ar,
-.ar-thin,
-.ar-bold {
-  box-sizing: border-box;
-  text-decoration: none;
-  text-transform: none;
-  font-variant: normal;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-`;
+fs.writeFileSync(path.join(distDir, "aricons.css"), css);
+fs.writeFileSync(
+  path.join(distDir, "aricons.min.css"),
+  css.replace(/\s+/g, " ").trim()
+);
 
-const css = base + rules.join("\n");
-
-const minified = new CleanCSS({
-  level: 2
-}).minify(css);
-
-if (minified.errors.length) {
-  throw new Error(minified.errors.join("\n"));
-}
-
-await writeFile(resolve(dist, "aricons.css"), css);
-await writeFile(resolve(dist, "aricons.min.css"), minified.styles);
-
-console.log("aricons.css generated successfully");
-console.log("aricons.min.css generated successfully");
+console.log("Regular and Solid CSS generated successfully.");

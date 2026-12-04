@@ -1,15 +1,3 @@
-
-.ar,
-.ar-thin,
-.ar-bold {
-  box-sizing: border-box;
-  text-decoration: none;
-  text-transform: none;
-  font-variant: normal;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
 @font-face {
   font-family: "aricons";
   src: url("./aricons.woff2") format("woff2");
@@ -22,73 +10,27 @@
   font-family: "aricons";
   font-style: normal;
   font-weight: normal;
-  line-height: 1;
-  display: inline-block;
-  vertical-align: middle;
-  speak: none;
 }
-
-.ar::before {
-  display: inline-block;
-}
-
 
 .ar.shop::before {
   content: "\f101";
 }
 
-
 @font-face {
-  font-family: "aricons-thin";
-  src: url("./aricons-thin.woff2") format("woff2");
+  font-family: "aricons-solid";
+  src: url("./aricons-solid.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: block;
 }
 
-.ar-thin {
-  font-family: "aricons-thin";
+.ar-solid {
+  font-family: "aricons-solid";
   font-style: normal;
   font-weight: normal;
-  line-height: 1;
-  display: inline-block;
-  vertical-align: middle;
-  speak: none;
 }
 
-.ar-thin::before {
-  display: inline-block;
-}
-
-
-.ar-thin.shop::before {
+.ar-solid.shop::before {
   content: "\f101";
 }
 
-
-@font-face {
-  font-family: "aricons-bold";
-  src: url("./aricons-bold.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: block;
-}
-
-.ar-bold {
-  font-family: "aricons-bold";
-  font-style: normal;
-  font-weight: normal;
-  line-height: 1;
-  display: inline-block;
-  vertical-align: middle;
-  speak: none;
-}
-
-.ar-bold::before {
-  display: inline-block;
-}
-
-
-.ar-bold.shop::before {
-  content: "\f101";
-}

@@ -5,19 +5,21 @@
   "icons": [
     {
       "name": "shop",
-      "category": "General",
+      "category": "Commerce",
       "tags": [
-        "shop"
+        "shop",
+        "store",
+        "ecommerce",
+        "shopping",
+        "bag"
       ],
       "unicode": {
         "regular": 61697,
-        "thin": 61697,
-        "bold": 61697
+        "solid": 61697
       },
       "styles": [
         "regular",
-        "thin",
-        "bold"
+        "solid"
       ]
     }
   ]

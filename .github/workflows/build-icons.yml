@@ -1,0 +1,56 @@
+
+name: Build Aricons
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "svgs/**"
+      - "packages/icons/icons-data.json"
+      - "packages/icons/scripts/**"
+      - "packages/icons/package.json"
+      - "package.json"
+      - "package-lock.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Root Dependencies
+        run: npm ci
+
+      - name: Build Icon Fonts, CSS and Catalog
+        run: npm run build:icons
+
+      - name: Install Docs Dependencies
+        working-directory: apps/docs
+        run: npm ci
+
+      - name: Build Documentation Website
+        working-directory: apps/docs
+        run: npm run build
+
+      - name: Commit Generated Icon Files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packages/icons/dist
+          git diff --cached --quiet || git commit -m "chore: rebuild icon assets"
+          git push

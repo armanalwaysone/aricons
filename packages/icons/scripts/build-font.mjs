@@ -10,12 +10,8 @@ const styles = [
     name: "aricons"
   },
   {
-    input: "thin",
-    name: "aricons-thin"
-  },
-  {
-    input: "bold",
-    name: "aricons-bold"
+    input: "solid",
+    name: "aricons-solid"
   }
 ];
 

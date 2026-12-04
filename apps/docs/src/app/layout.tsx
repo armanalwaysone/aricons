@@ -21,6 +21,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         {/* <link rel="stylesheet" href="/aricons/aricons.css" /> */}
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet"></link>
       </head>
       <body>{children}</body>
     </html>
