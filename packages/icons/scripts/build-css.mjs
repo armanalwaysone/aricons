@@ -3,6 +3,11 @@ import fs from "node:fs";
 import path from "node:path";
 
 const distDir = path.resolve(process.cwd(), "packages/icons/dist");
+function escapeCssClassName(name) {
+  return name.replace(/^[0-9]/, (char) => {
+    return `\\${char.charCodeAt(0).toString(16)} `;
+  });
+}
 
 const styles = [
   {
@@ -41,7 +46,7 @@ for (const style of styles) {
 `;
 
   for (const [name, unicode] of Object.entries(metadata)) {
-    css += `.${style.prefix}.${name}::before {
+    css += `.${style.prefix}.${escapeCssClassName(name)}::before {
   content: "\\${Number(unicode).toString(16)}";
 }
 
