@@ -1,9 +1,4 @@
 {
-  "icons": {
-    "shop": {
-      "category": "Commerce",
-      "tags": ["shop", "store", "ecommerce", "shopping", "bag"]
-    }
-  },
-  "order": ["shop"]
+  "icons": {},
+  "order": []
 }
