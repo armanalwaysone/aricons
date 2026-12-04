@@ -12,12 +12,16 @@
   font-weight: normal;
 }
 
-.ar.bagtest::before {
+.ar.\31 -squre::before {
   content: "\f101";
 }
 
-.ar.zerro::before {
+.ar.bagtest::before {
   content: "\f102";
+}
+
+.ar.zerro::before {
+  content: "\f103";
 }
 
 @font-face {
@@ -34,19 +38,23 @@
   font-weight: normal;
 }
 
-.ar-solid.apple-music::before {
+.ar-solid.\31 -squre::before {
   content: "\f101";
 }
 
-.ar-solid.bagtest::before {
+.ar-solid.apple-music::before {
   content: "\f102";
 }
 
-.ar-solid.shop::before {
+.ar-solid.bagtest::before {
   content: "\f103";
 }
 
-.ar-solid.zerro::before {
+.ar-solid.shop::before {
   content: "\f104";
+}
+
+.ar-solid.zerro::before {
+  content: "\f105";
 }
 

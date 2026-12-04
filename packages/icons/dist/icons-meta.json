@@ -1,46 +1,20 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 4,
+  "total": 5,
   "icons": [
     {
-      "name": "apple-music",
+      "name": "1-squre",
       "category": "General",
       "tags": [
-        "apple-music"
-      ],
-      "unicode": {
-        "solid": 61697
-      },
-      "styles": [
-        "solid"
-      ]
-    },
-    {
-      "name": "bagtest",
-      "category": "General",
-      "tags": [
-        "bagtest"
+        "1-squre"
       ],
       "unicode": {
         "regular": 61697,
-        "solid": 61698
+        "solid": 61697
       },
       "styles": [
         "regular",
-        "solid"
-      ]
-    },
-    {
-      "name": "shop",
-      "category": "General",
-      "tags": [
-        "shop"
-      ],
-      "unicode": {
-        "solid": 61699
-      },
-      "styles": [
         "solid"
       ]
     },
@@ -51,11 +25,52 @@
         "zerro"
       ],
       "unicode": {
-        "regular": 61698,
-        "solid": 61700
+        "regular": 61699,
+        "solid": 61701
       },
       "styles": [
         "regular",
+        "solid"
+      ]
+    },
+    {
+      "name": "bagtest",
+      "category": "General",
+      "tags": [
+        "bagtest"
+      ],
+      "unicode": {
+        "regular": 61698,
+        "solid": 61699
+      },
+      "styles": [
+        "regular",
+        "solid"
+      ]
+    },
+    {
+      "name": "apple-music",
+      "category": "General",
+      "tags": [
+        "apple-music"
+      ],
+      "unicode": {
+        "solid": 61698
+      },
+      "styles": [
+        "solid"
+      ]
+    },
+    {
+      "name": "shop",
+      "category": "General",
+      "tags": [
+        "shop"
+      ],
+      "unicode": {
+        "solid": 61700
+      },
+      "styles": [
         "solid"
       ]
     }
