@@ -1,7 +1,7 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 4,
+  "total": 3,
   "icons": [
     {
       "name": "1-squre",
@@ -26,7 +26,7 @@
       ],
       "unicode": {
         "regular": 61699,
-        "solid": 61700
+        "solid": 61699
       },
       "styles": [
         "regular",
@@ -45,19 +45,6 @@
       },
       "styles": [
         "regular",
-        "solid"
-      ]
-    },
-    {
-      "name": "shop",
-      "category": "General",
-      "tags": [
-        "shop"
-      ],
-      "unicode": {
-        "solid": 61699
-      },
-      "styles": [
         "solid"
       ]
     }

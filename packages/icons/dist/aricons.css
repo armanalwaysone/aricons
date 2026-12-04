@@ -46,11 +46,7 @@
   content: "\f102";
 }
 
-.ar-solid.shop::before {
-  content: "\f103";
-}
-
 .ar-solid.zerro::before {
-  content: "\f104";
+  content: "\f103";
 }
 
