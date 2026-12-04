@@ -1,17 +1,13 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 1,
+  "total": 2,
   "icons": [
     {
-      "name": "shop",
-      "category": "Commerce",
+      "name": "bagtest",
+      "category": "General",
       "tags": [
-        "shop",
-        "store",
-        "ecommerce",
-        "shopping",
-        "bag"
+        "bagtest"
       ],
       "unicode": {
         "regular": 61697,
@@ -19,6 +15,19 @@
       },
       "styles": [
         "regular",
+        "solid"
+      ]
+    },
+    {
+      "name": "shop",
+      "category": "General",
+      "tags": [
+        "shop"
+      ],
+      "unicode": {
+        "solid": 61698
+      },
+      "styles": [
         "solid"
       ]
     }

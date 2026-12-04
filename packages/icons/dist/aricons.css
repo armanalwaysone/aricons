@@ -12,7 +12,7 @@
   font-weight: normal;
 }
 
-.ar.shop::before {
+.ar.bagtest::before {
   content: "\f101";
 }
 
@@ -30,7 +30,11 @@
   font-weight: normal;
 }
 
-.ar-solid.shop::before {
+.ar-solid.bagtest::before {
   content: "\f101";
+}
+
+.ar-solid.shop::before {
+  content: "\f102";
 }
 
