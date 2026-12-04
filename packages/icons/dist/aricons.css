@@ -16,12 +16,8 @@
   content: "\f101";
 }
 
-.ar.bagtest::before {
-  content: "\f102";
-}
-
 .ar.zerro::before {
-  content: "\f103";
+  content: "\f102";
 }
 
 @font-face {
