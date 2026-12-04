@@ -5,6 +5,12 @@
       "tags": [
         "bagtest"
       ]
+    },
+    "zerro": {
+      "category": "General",
+      "tags": [
+        "zerro"
+      ]
     }
   },
   "order": []
