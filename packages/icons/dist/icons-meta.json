@@ -1,8 +1,21 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 2,
+  "total": 3,
   "icons": [
+    {
+      "name": "apple-music",
+      "category": "General",
+      "tags": [
+        "apple-music"
+      ],
+      "unicode": {
+        "solid": 61697
+      },
+      "styles": [
+        "solid"
+      ]
+    },
     {
       "name": "bagtest",
       "category": "General",
@@ -11,7 +24,7 @@
       ],
       "unicode": {
         "regular": 61697,
-        "solid": 61697
+        "solid": 61698
       },
       "styles": [
         "regular",
@@ -25,7 +38,7 @@
         "shop"
       ],
       "unicode": {
-        "solid": 61698
+        "solid": 61699
       },
       "styles": [
         "solid"

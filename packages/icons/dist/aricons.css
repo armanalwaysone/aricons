@@ -30,11 +30,15 @@
   font-weight: normal;
 }
 
-.ar-solid.bagtest::before {
+.ar-solid.apple-music::before {
   content: "\f101";
 }
 
-.ar-solid.shop::before {
+.ar-solid.bagtest::before {
   content: "\f102";
+}
+
+.ar-solid.shop::before {
+  content: "\f103";
 }
 
