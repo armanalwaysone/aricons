@@ -1,11 +1,5 @@
 {
   "icons": {
-    "bagtest": {
-      "category": "General",
-      "tags": [
-        "bagtest"
-      ]
-    },
     "zerro": {
       "category": "General",
       "tags": [
@@ -21,7 +15,6 @@
   },
   "order": [
     "1-squre",
-    "zerro",
-    "bagtest"
+    "zerro"
   ]
 }
