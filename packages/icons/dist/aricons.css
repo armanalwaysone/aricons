@@ -42,19 +42,15 @@
   content: "\f101";
 }
 
-.ar-solid.apple-music::before {
+.ar-solid.bagtest::before {
   content: "\f102";
 }
 
-.ar-solid.bagtest::before {
+.ar-solid.shop::before {
   content: "\f103";
 }
 
-.ar-solid.shop::before {
-  content: "\f104";
-}
-
 .ar-solid.zerro::before {
-  content: "\f105";
+  content: "\f104";
 }
 

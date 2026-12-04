@@ -1,7 +1,7 @@
 {
   "name": "aricons",
   "version": "1.0.0",
-  "total": 5,
+  "total": 4,
   "icons": [
     {
       "name": "1-squre",
@@ -26,7 +26,7 @@
       ],
       "unicode": {
         "regular": 61699,
-        "solid": 61701
+        "solid": 61700
       },
       "styles": [
         "regular",
@@ -41,23 +41,10 @@
       ],
       "unicode": {
         "regular": 61698,
-        "solid": 61699
-      },
-      "styles": [
-        "regular",
-        "solid"
-      ]
-    },
-    {
-      "name": "apple-music",
-      "category": "General",
-      "tags": [
-        "apple-music"
-      ],
-      "unicode": {
         "solid": 61698
       },
       "styles": [
+        "regular",
         "solid"
       ]
     },
@@ -68,7 +55,7 @@
         "shop"
       ],
       "unicode": {
-        "solid": 61700
+        "solid": 61699
       },
       "styles": [
         "solid"
