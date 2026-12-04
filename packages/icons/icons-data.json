@@ -1,4 +1,11 @@
 {
-  "icons": {},
+  "icons": {
+    "bagtest": {
+      "category": "General",
+      "tags": [
+        "bagtest"
+      ]
+    }
+  },
   "order": []
 }
